@@ -47,6 +47,7 @@ Series](https://riffomonas.org/reproducible_research/) by Pat Schloss.
 ## Examples
 
 ``` r
+
 if(interactive()){
   new_project()
 }

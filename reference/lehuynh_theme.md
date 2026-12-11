@@ -36,6 +36,7 @@ An object as returned by
 ## Examples
 
 ``` r
+
 library(ggplot2)
 
 fig <- ggplot(mtcars, aes(y = mpg, x = disp)) +

@@ -16,6 +16,7 @@ scientific manuscripts.
 `lehuynh` R package is available on CRAN via:
 
 ``` r
+
 install.packages("lehuynh")
 ```
 
@@ -23,13 +24,14 @@ To get the latest in-development features, install the development
 version from GitHub:
 
 ``` r
+
 if(!requireNamespace("devtools", quietly = TRUE)) {
  install.packages("devtools")
 }
 devtools::install_github("le-huynh/lehuynh")
 ```
 
-This package is also accessible for download via Zenodo with the DOI
+This package is also accessible for download via Zenodo with
 [10.5281/zenodo.11522849](https://doi.org/10.5281/zenodo.11522849).
 
 ### Functions

@@ -56,6 +56,7 @@ specified stopwords.
 ## Examples
 
 ``` r
+
 library(janeaustenr)
 
 austen_books() %>%

@@ -43,6 +43,7 @@ Ensure that this function is called within an **active project**.
 ## Examples
 
 ``` r
+
 if(interactive()){
   tidytuesday(year = 2021, week = 25)
 }

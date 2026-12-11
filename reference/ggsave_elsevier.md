@@ -65,6 +65,7 @@ artwork](https://www.elsevier.com/about/policies-and-standards/author/artwork-an
 ## Examples
 
 ``` r
+
 library(ggplot2)
 
 fig <- ggplot(mtcars, aes(y = mpg, x = disp)) +

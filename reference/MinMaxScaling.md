@@ -37,6 +37,7 @@ formula: \$\$scaled_x = \frac{x - \min(y)}{\max(y) - \min(y)}\$\$
 ## Examples
 
 ``` r
+
 dat1 = seq(from = 5, to = 30, length.out = 6)
 
 MinMaxScaling(dat1)
