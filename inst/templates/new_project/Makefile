@@ -2,7 +2,26 @@
 # target : prerequisite1 prerequisite2 prerequisite3
 #	(tab)recipe
 
-.PHONY: all clean
+#.PHONY : all
+#all : phony_target1 phony_target2
+
+#.PHONY : phony_target1
+#phony_target1 : target1 target2
+
+#.PHONY : phony_target2
+#phony_target2 : target3
+
+## Comment 1
+#target1 : prereq1.R data0.csv data1.RDS
+#  R CMD BATCH --no-save --no-restore prereq1.R prereq1_out.Rout
+
+## Comment 2
+#target2 : prereq2.py data2.csv
+#  python prereq2.py
+
+# Comment 3
+#target3 : prereq3.qmd
+#  quarto render prereq3.qmd
 
 ################################################################################
 #
@@ -41,13 +60,12 @@ data/process/data_name.csv
 #
 ################################################################################
 
-results/figures/fig_name.pdf results/figures/fig_name.tiff: \
+results/figures/fig_name.pdf results/figures/fig_name.png &: \
 code/plot_fig_name.R\
 code/get_tidy_data.R\
 data/process/data_name.csv
 	Rscript code/plot_fig_name.R
 	rm Rplots.pdf
-
 
 ################################################################################
 #
@@ -56,11 +74,11 @@ data/process/data_name.csv
 # Render the manuscript
 #
 ################################################################################
-submission/manuscript.pdf submission/manuscript.tex submission/manuscript.docx: \
-submission/manuscript.Rmd\
+manuscript/manuscript.pdf manuscript/manuscript.docx &: \
+manuscript/manuscript.Rmd\
 data/process/data_name.csv\
-submission/fig_name.pdf\
-submission/xxxx.csl\
-submission/references.bib
-	R -e 'rmarkdown::render("submission/manuscript.Rmd", output_format="all")'
+manuscript/fig_name.pdf\
+manuscript/xxxx.csl\
+manuscript/references.bib
+	R -e 'rmarkdown::render("manuscript/manuscript.Rmd", output_format="all")'
 

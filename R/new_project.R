@@ -39,10 +39,10 @@ new_project <- function(){
 
           usethis::proj_get()
 
-          dir_main <- c("data", "code", "results", "exploratory", "submission")
+          dir_main <- c("data", "code", "results", "exploratory", "manuscript")
 
           dir_sub <- c("data/raw",
-                       "data/process",
+                       "data/processed",
                        "results/figures",
                        "results/tables",
                        "results/pictures",
@@ -70,7 +70,7 @@ new_project <- function(){
                                 package = "lehuynh")
 
           usethis::use_template(template = "new_project/manuscript.Rmd",
-                                save_as = "submission/manuscript.Rmd",
+                                save_as = "manuscript/manuscript.Rmd",
                                 package = "lehuynh")
 
 }

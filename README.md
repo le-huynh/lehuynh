@@ -18,9 +18,9 @@ stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://
 `lehuynh` is an R package comprising a collection of miscellaneous R
 functions and templates that I find particularly useful.
 
-This package includes:  
+This package includes:\
 - Functions for graphics, data importation, data transformation, and
-general utilities.  
+general utilities.\
 - Templates for Exploratory Analysis, Bayesian modeling, and crafting
 scientific manuscripts.
 
@@ -42,7 +42,7 @@ if(!requireNamespace("devtools", quietly = TRUE)) {
 devtools::install_github("le-huynh/lehuynh")
 ```
 
-This package is also accessible for download via Zenodo with the DOI
+This package is also accessible for download via Zenodo with
 [10.5281/zenodo.11522849](https://doi.org/10.5281/zenodo.11522849).
 
 ### Functions
